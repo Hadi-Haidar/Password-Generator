@@ -1,0 +1,59 @@
+body{
+    margin: 0px;
+    background-color: #1F2937;
+    font-family: "Karla", sans-serif;
+    color:white ;
+}
+
+.generate-section{
+    width: 480px;
+    height: 480px;
+    margin: 150px 0px 10px 50px;
+    
+}
+h1{
+size: 40px;
+line-height: 40px;
+font-weight: 800px;
+margin-bottom: 0px;
+}
+#span{
+    color: #6EE7B7;
+}
+p{
+    color: #D5D4D8;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 400px;
+    font-family: "Inter", sans-serif;
+    margin-top: 2px;
+}
+button{
+    width:191px ;
+    height: 42px;
+    margin-top: 50px;
+    color: white;
+    background-color: #10B981;
+    padding: 9px 17px 9px 15px;
+    border: none;
+    border-radius: 6px;
+}
+.border{
+    border-bottom: 1px solid #2F3E53; 
+    margin-top: 40px;  
+}
+.password-section{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    gap: 70px;
+}
+.password-fields{
+    background-color: #273549;
+    color: #55F991;
+    width: 210px;
+    height: 40px;
+    border-radius: 6px;
+    font-family: "Inter", sans-serif;
+    padding: 15px 0px 0px 20px;
+}
